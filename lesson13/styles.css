@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@100..900&display=swap');
+
+* {
+    font-family: "Noto Sans Lao", sans-serif;
+}
+
+.message {
+    background-color: #EEEEEE;
+    border: 2px solid #17313E;
+    padding: 16px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.dark-theme {
+    background-color: #1A1A1A;
+    color: #FFF;
+}
+
+.dark-theme .message {
+    background-color: #333333;
+    color: #FFF;
+    border-color: #FED16A;
+}
+
+.dark-theme .theme-button {
+    font-size: 14px;
+    padding: 10px;
+    background-color: #E43636;
+    color: #FFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.theme-button {
+    font-size: 14px;
+    padding: 10px;
+    background-color: #386641;
+    color: #FFF;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* .message.orange-box {
+    background-color: #F97A00;
+    color: #FFF;
+}
+
+.message.green-box {
+    background-color: #386641;
+    color: #FFF;
+} */

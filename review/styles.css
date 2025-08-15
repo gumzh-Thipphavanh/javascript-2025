@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@100..900&display=swap');
+
+:root {
+    --color-1: #3E5F44;
+    --color-2: #5E936C;
+    --color-3: #93DA97;
+    --color-4: #E8FFD7;
+}
+
+html, body {
+    display: flex;
+    padding: 0;
+    margin: 0 auto;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    max-width: 768px;
+    font-family: "Noto Sans Lao", sans-serif;
+    background-color: var(--color-2);
+}
+
+h1 {
+    font-size: 64px;
+    color: var(--color-4);
+}
